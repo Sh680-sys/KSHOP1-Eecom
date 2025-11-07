@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KSHOP1.PL", "KSHOP1.PL\KSHOP1.PL.csproj", "{946B862F-1A35-402D-9394-A75C055A879E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KSHOP.DAL", "KSHOP1.DAL\KSHOP.DAL.csproj", "{E345249E-17C1-4091-9433-68EFBB5404F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KSHOP1.BLL", "KSHOP1.BLL\KSHOP1.BLL (2).csproj", "{90533D27-CEE2-4BC2-9878-822AA1B2CDB1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{946B862F-1A35-402D-9394-A75C055A879E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{946B862F-1A35-402D-9394-A75C055A879E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{946B862F-1A35-402D-9394-A75C055A879E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{946B862F-1A35-402D-9394-A75C055A879E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E345249E-17C1-4091-9433-68EFBB5404F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E345249E-17C1-4091-9433-68EFBB5404F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E345249E-17C1-4091-9433-68EFBB5404F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E345249E-17C1-4091-9433-68EFBB5404F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{90533D27-CEE2-4BC2-9878-822AA1B2CDB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90533D27-CEE2-4BC2-9878-822AA1B2CDB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90533D27-CEE2-4BC2-9878-822AA1B2CDB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90533D27-CEE2-4BC2-9878-822AA1B2CDB1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {15A2CACA-75AC-4821-92D9-A5DC764D89E3}
+	EndGlobalSection
+EndGlobal

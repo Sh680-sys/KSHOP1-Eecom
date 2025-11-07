@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<AssemblyName>KShop1.BLL</AssemblyName>
+		<RootNamespace>KShop1.BLL</RootNamespace>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\KSHOP1.DAL\KSHOP.DAL.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Mapster" Version="7.4.0" />
+		<PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="9.0.9" />
+		<PackageReference Include="QuestPDF" Version="2025.7.2" />
+		<PackageReference Include="Stripe.net" Version="49.0.0" />
+	</ItemGroup>
+</Project>
